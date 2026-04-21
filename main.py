@@ -28,6 +28,8 @@ def load_data(file_path: str) -> List[Dict[str, Any]]:
             except ValueError:
                 # not a number, e.g., Z
                 pass
+            except TypeError:
+                pass
         student['grades'] = grades_as_float
     return students_list
 
